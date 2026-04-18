@@ -1,19 +1,19 @@
 import { useState } from "react";
 
 export default function Counter() {
-
-//   let [stateVariable,setStateVariable] = useState(0);
-  let [count, setCount]= useState(0); 
+  //   let [stateVariable,setStateVariable] = useState(0);
+  let [count, setCount] = useState(0);
   console.log("component is rendered");
   console.log(`count: ${count}`);
 
-  let incCount=()=>{
-    setCount(count + 1);
-    console.log(`inside incCount, count= ${count}`);
+  let incCount = () => {
+    // setCount((currCount) => {return currCount + 1});
+    // setCount((currCount) => {return currCount + 1});
 
-  }
+    setCount(25);
+  };
 
-    return (
+  return (
     <div>
       <h3>Count={count}</h3>
       <button onClick={incCount}>Increase Count</button>
