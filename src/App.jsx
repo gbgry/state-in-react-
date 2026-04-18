@@ -4,15 +4,17 @@ import viteLogo from "./assets/vite.svg";
 import heroImg from "./assets/hero.png";
 import "./App.css";
 import Counter from "./Counter"
+import LikeButton from "./LikeButton"
 
 
 function App() {
-  const [count, setCount] = useState(0);
+
 
   return (
     <>
-      <h1>State in React</h1>
-      <Counter/>
+      <p>State in React</p>
+      {/* <Counter/> */}
+      <LikeButton/>
     </>
   );
 }
