@@ -13,8 +13,8 @@ function App() {
   return (
     <>
       <p>State in React</p>
-      {/* <Counter/> */}
-      <LikeButton/>
+      <Counter/>
+      {/* <LikeButton/> */}
     </>
   );
 }
